@@ -1,0 +1,9 @@
+{
+  "name": "ITDR Dashboard Importer",
+  "id": "itdr-dashboard-importer-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ]
+}
